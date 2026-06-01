@@ -2,7 +2,6 @@ from __future__ import annotations
 
 from typing import Any
 
-
 def _extract_text(completion: Any) -> str:
     if isinstance(completion, str):
         return completion
